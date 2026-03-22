@@ -1,0 +1,74 @@
+/* Reset */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Main Container */
+.App {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: linear-gradient(135deg, #1e3c72, #2a5298);
+}
+
+/* Card UI */
+.card {
+  background: #ffffff;
+  padding: 40px;
+  border-radius: 16px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.2);
+  text-align: center;
+  width: 350px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Hover Effect */
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.25);
+}
+
+/* Title */
+.title {
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+/* Subtitle */
+.subtitle {
+  color: #555;
+  margin-bottom: 20px;
+}
+
+/* Status */
+.status {
+  font-size: 18px;
+  font-weight: bold;
+  margin: 20px 0;
+}
+
+/* Footer Text */
+.footer {
+  font-size: 14px;
+  color: #777;
+}
+
+/* Optional Button (for future PWA install button) */
+.button {
+  margin-top: 20px;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  background-color: #2a5298;
+  color: white;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background 0.3s ease;
+}
+
+.button:hover {
+  background-color: #1e3c72;
+}
